@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Eras of Defense | Solis Interactive</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+      gap: 8px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-btn {
+      background: #0f172a;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+      text-align: center;
+      transition: all 0.15s;
+    }
+    .lang-btn:hover {
+      border-color: var(--accent);
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+    h1 { margin-top: 0; font-size: 26px; color: #ffffff; }
+    h2 {
+      margin-top: 24px;
+      font-size: 18px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+    }
+    p, li { color: var(--text); font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    footer {
+      margin-top: 32px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-grid" id="lang-buttons">
+      <button class="lang-btn" data-lang="sk" onclick="setLang('sk')">Slovenčina</button>
+      <button class="lang-btn active" data-lang="en" onclick="setLang('en')">English</button>
+      <button class="lang-btn" data-lang="cs" onclick="setLang('cs')">Čeština</button>
+      <button class="lang-btn" data-lang="pl" onclick="setLang('pl')">Polski</button>
+      <button class="lang-btn" data-lang="de" onclick="setLang('de')">Deutsch</button>
+      <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">Français</button>
+      <button class="lang-btn" data-lang="es" onclick="setLang('es')">Español</button>
+      <button class="lang-btn" data-lang="pt" onclick="setLang('pt')">Português</button>
+      <button class="lang-btn" data-lang="ru" onclick="setLang('ru')">Русский</button>
+      <button class="lang-btn" data-lang="zh" onclick="setLang('zh')">中文</button>
+      <button class="lang-btn" data-lang="ja" onclick="setLang('ja')">日本語</button>
+      <button class="lang-btn" data-lang="ko" onclick="setLang('ko')">한국어</button>
+    </div>
+
+    <div id="policy-body"></div>
+
+    <footer>
+      &copy; 2026 Solis Interactive • Eras of Defense (<code>sk.eryobrany.game</code>). All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    const CONTACT_EMAIL = "solissinteractive@gmail.com";
+    const STUDIO_NAME = "Solis Interactive";
+
+    const POLICIES = {
+      en: {
+        title: "Privacy Policy – Eras of Defense",
+        meta: `Effective Date: December 26, 2026 • Developer: ${STUDIO_NAME} • Package: sk.eryobrany.game`,
+        intro: `This Privacy Policy explains how <strong>${STUDIO_NAME}</strong> ("we", "our") handles information when you install and play our mobile game <strong>Eras of Defense</strong> on Android. We collect only the minimal technical data required for saving game progress, displaying ads, and maintaining app stability.`,
+        h1: "1. Information We Collect",
+        p1: "We do not require account registration and do not directly collect your name, address, or phone number. The Game uses local device storage and third-party services that may process technical identifiers:",
+        l1: [
+          "<strong>Local Game Progress:</strong> Campaign progress, unlocked eras, upgrades, daily rewards, and settings are stored locally on your device (<code>localStorage</code>).",
+          "<strong>Advertising & Device Identifiers:</strong> Google AdMob may collect your Android Advertising ID, IP address, approximate location (country/region), device model, OS version, and ad interaction data.",
+          "<strong>In-App Purchases:</strong> Optional purchases (such as "Remove Ads") are processed securely via Google Play Billing. We never receive your payment card details."
+        ],
+        h2: "2. Third-Party Services",
+        p2: "The Game integrates the following services governed by their own privacy policies:",
+        h3: "3. Children's Privacy",
+        p3: "Eras of Defense is intended for a general audience and is not directed to children under 13 (or the applicable age of digital consent in your country). We do not knowingly collect personal data from children.",
+        h4: "4. Your Choices & Data Deletion",
+        l4: [
+          "<strong>Reset Local Data:</strong> Clear app storage/cache in Android Settings or uninstall the Game to delete all locally saved progress.",
+          "<strong>Ad Personalization:</strong> Opt out of personalized ads or reset your Advertising ID in Android under <em>Settings &gt; Google &gt; Ads</em>."
+        ],
+        h5: "5. Contact",
+        p5: `Questions about privacy or support? Contact <strong>${STUDIO_NAME}</strong> by email at <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      sk: {
+        title: "Zásady ochrany osobných údajov – Eras of Defense",
+        meta: `Dátum účinnosti: 26. december 2026 • Vývojár: ${STUDIO_NAME} • Balík: sk.eryobrany.game`,
+        intro: `Tieto Zásady ochrany osobných údajov vysvetľujú, ako štúdio <strong>${STUDIO_NAME}</strong> („my“) nakladá s údajmi pri hraní mobilnej hry <strong>Eras of Defense</strong> na zariadeniach Android. Spracúvame len nevyhnutné technické údaje potrebné na ukladanie postupu, reklamy a stabilitu aplikácie.`,
+        h1: "1. Aké údaje spracúvame",
+        p1: "Hra nevyžaduje registráciu a nezbiera vaše meno, adresu ani telefónne číslo. Využíva lokálne úložisko a služby tretích strán:",
+        l1: [
+          "<strong>Lokálny postup v hre:</strong> Postup v kampani, éry, vylepšenia, denné odmeny a nastavenia sa ukladajú lokálne vo vašom zariadení (<code>localStorage</code>).",
+          "<strong>Reklamné identifikátory:</strong> Google AdMob môže spracúvať reklamný identifikátor Android (Advertising ID), IP adresu, krajinu/región, model zariadenia a interakcie s reklamami.",
+          "<strong>Nákupy v aplikácii:</strong> Voliteľné nákupy (napr. „Remove Ads“) spracúva výhradne Google Play Billing. K údajom o platobnej karte nemáme prístup."
+        ],
+        h2: "2. Služby tretích strán",
+        p2: "Hra využíva nasledujúce služby tretích strán:",
+        h3: "3. Ochrana súkromia detí",
+        p3: "Hra je určená pre širokú verejnosť a nie je cielená na deti mladšie ako 13 rokov. Vedome nezhromažďujeme žiadne osobné údaje detí.",
+        h4: "4. Vaše práva a vymazanie údajov",
+        l4: [
+          "<strong>Vymazanie lokálnych údajov:</strong> Všetok lokálny postup vymažete vymazaním údajov aplikácie v nastaveniach Androidu alebo odinštalovaním hry.",
+          "<strong>Nastavenie reklám:</strong> Prispôsobenie reklám môžete vypnúť v zariadení v časti <em>Nastavenia &gt; Google &gt; Reklamy</em>."
+        ],
+        h5: "5. Kontakt",
+        p5: `Otázky ohľadom ochrany súkromia alebo podpory smerujte na <strong>${STUDIO_NAME}</strong> na e-mail <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      cs: {
+        title: "Zásady ochrany osobních údajů – Eras of Defense",
+        meta: `Datum účinnosti: 26. prosince 2026 • Vývojář: ${STUDIO_NAME} • Balíček: sk.eryobrany.game`,
+        intro: `Tyto Zásady ochrany osobních údajů vysvětlují, jak studio <strong>${STUDIO_NAME}</strong> nakládá s údaji při hraní mobilní hry <strong>Eras of Defense</strong> na zařízeních Android. Zpracováváme pouze nezbytné technické údaje pro ukládání postupu, reklamy a stabilitu hry.`,
+        h1: "1. Jaké údaje shromažďujeme",
+        p1: "Hra nevyžaduje registraci účtu a přímo neshromažďuje vaše jméno, adresu ani telefonní číslo. Využívá lokální úložiště zařízení a služby třetích stran:",
+        l1: [
+          "<strong>Lokální postup ve hře:</strong> Postup kampaní, odemčené éry, vylepšení, denní odměny a nastavení jsou uloženy lokálně ve vašem zařízení (<code>localStorage</code>).",
+          "<strong>Reklamní identifikátory:</strong> Google AdMob může zpracovávat reklamní identifikátor Android, IP adresu, přibližnou polohu (zemi), model zařízení a interakce s reklamami.",
+          "<strong>Nákupy v aplikaci:</strong> Volitelné nákupy (např. „Remove Ads“) zpracovává bezpečně Google Play Billing. Údaje o vaší platební kartě nezískáváme."
+        ],
+        h2: "2. Služby třetích stran",
+        p2: "Hra využívá následující služby třetích stran:",
+        h3: "3. Ochrana soukromí dětí",
+        p3: "Hra je určena široké veřejnosti a není cílena na děti mladší 13 let. Vědomě neshromažďujeme osobní údaje dětí.",
+        h4: "4. Vaše volby a smazání údajů",
+        l4: [
+          "<strong>Smazání lokálních dat:</strong> Veškerý postup smažete vymazáním dat aplikace v nastavení Androidu nebo odinstalováním hry.",
+          "<strong>Personalizace reklam:</strong> Personalizované reklamy můžete vypnout v <em>Nastavení &gt; Google &gt; Reklamy</em>."
+        ],
+        h5: "5. Kontakt",
+        p5: `Dotazy ohledně soukromí zasílejte na <strong>${STUDIO_NAME}</strong> e-mailem na <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      pl: {
+        title: "Polityka prywatności – Eras of Defense",
+        meta: `Data wejścia w życie: 26 grudnia 2026 • Deweloper: ${STUDIO_NAME} • Pakiet: sk.eryobrany.game`,
+        intro: `Niniejsza Polityka prywatności wyjaśnia, w jaki sposób studio <strong>${STUDIO_NAME}</strong> przetwarza dane w grze mobilnej <strong>Eras of Defense</strong> na urządzeniach z systemem Android. Przetwarzamy wyłącznie niezbędne dane techniczne wymagane do zapisywania postępów, wyświetlania reklam i stabilności aplikacji.`,
+        h1: "1. Zbierane informacje",
+        p1: "Gra nie wymaga zakładania konta i nie gromadzi bezpośrednio Twojego imienia, adresu ani numeru telefonu. Wykorzystuje pamięć lokalną urządzenia oraz usługi stron trzecich:",
+        l1: [
+          "<strong>Lokalne postępy w grze:</strong> Postępy kampanii, odblokowane ery, ulepszenia, codzienne nagrody i ustawienia są zapisywane lokalnie na urządzeniu (<code>localStorage</code>).",
+          "<strong>Identyfikatory reklamowe:</strong> Google AdMob może zbierać identyfikator reklamowy Androida, adres IP, przybliżoną lokalizację (kraj), model urządzenia oraz dane o interakcjach z reklamami.",
+          "<strong>Zakupy w aplikacji:</strong> Opcjonalne zakupy (np. „Remove Ads”) są przetwarzane przez Google Play Billing. Nie mamy dostępu do danych Twojej karty płatniczej."
+        ],
+        h2: "2. Usługi stron trzecich",
+        p2: "Gra korzysta z następujących usług stron trzecich:",
+        h3: "3. Prywatność dzieci",
+        p3: "Gra jest przeznaczona dla ogólnego grona odbiorców i nie jest skierowana do dzieci poniżej 13 roku życia. Nie gromadzimy świadomie danych osobowych dzieci.",
+        h4: "4. Twoje wybory i usuwanie danych",
+        l4: [
+          "<strong>Usunięcie danych lokalnych:</strong> Możesz usunąć wszystkie zapisane postępy, czyszcząc dane aplikacji w ustawieniach Androida lub odinstalowując grę.",
+          "<strong>Personalizacja reklam:</strong> Możesz zrezygnować ze spersonalizowanych reklam w ustawieniach urządzenia: <em>Ustawienia &gt; Google &gt; Reklamy</em>."
+        ],
+        h5: "5. Kontakt",
+        p5: `Pytania dotyczące prywatności prosimy kierować do <strong>${STUDIO_NAME}</strong> e-mailem na adres: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      de: {
+        title: "Datenschutzerklärung – Eras of Defense",
+        meta: `Gültig ab: 26. Dezember 2026 • Entwickler: ${STUDIO_NAME} • Paket: sk.eryobrany.game`,
+        intro: `Diese Datenschutzerklärung erläutert, wie <strong>${STUDIO_NAME}</strong> Daten im Handyspiel <strong>Eras of Defense</strong> auf Android-Geräten verarbeitet. Wir erheben nur die minimalen technischen Daten, die zum Speichern des Spielfortschritts, für Werbung und zur App-Stabilität erforderlich sind.`,
+        h1: "1. Welche Daten wir erfassen",
+        p1: "Für das Spiel ist keine Registrierung erforderlich und wir erfassen weder Ihren Namen noch Ihre Adresse oder Telefonnummer. Das Spiel nutzt lokalen Gerätespeicher und Dienste von Drittanbietern:",
+        l1: [
+          "<strong>Lokaler Spielfortschritt:</strong> Kampagnenfortschritt, freigeschaltete Epochen, Upgrades, tägliche Belohnungen und Einstellungen werden lokal auf Ihrem Gerät gespeichert (<code>localStorage</code>).",
+          "<strong>Werbe- & Gerätekennungen:</strong> Google AdMob kann Ihre Android-Werbe-ID, IP-Adresse, den ungefähren Standort (Land/Region), das Gerätemodell sowie Werbeinteraktionen erfassen.",
+          "<strong>In-App-Käufe:</strong> Optionale Käufe (z. B. „Remove Ads“) werden sicher über Google Play Billing abgewickelt. Wir erhalten keine Zahlungsdaten."
+        ],
+        h2: "2. Dienste von Drittanbietern",
+        p2: "Das Spiel integriert folgende Dienste von Drittanbietern:",
+        h3: "3. Datenschutz für Kinder",
+        p3: "Eras of Defense richtet sich an ein allgemeines Publikum und nicht an Kinder unter 13 Jahren. Wir erfassen wissentlich keine personenbezogenen Daten von Kindern.",
+        h4: "4. Ihre Wahlmöglichkeiten & Datenlöschung",
+        l4: [
+          "<strong>Lokale Daten löschen:</strong> Löschen Sie den App-Speicher in den Android-Einstellungen oder deinstallieren Sie das Spiel, um alle lokal gespeicherten Daten zu entfernen.",
+          "<strong>Personalisierte Werbung:</strong> Sie können personalisierte Werbung unter <em>Einstellungen &gt; Google &gt; Werbung</em> deaktivieren."
+        ],
+        h5: "5. Kontakt",
+        p5: `Fragen zum Datenschutz? Kontaktieren Sie <strong>${STUDIO_NAME}</strong> per E-Mail an <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      fr: {
+        title: "Politique de confidentialité – Eras of Defense",
+        meta: `Date d'entrée en vigueur : 26 décembre 2026 • Développeur : ${STUDIO_NAME} • Package : sk.eryobrany.game`,
+        intro: `Cette Politique de confidentialité explique comment <strong>${STUDIO_NAME}</strong> traite les informations dans le jeu mobile <strong>Eras of Defense</strong> sur Android. Nous ne collectons que les données techniques minimales nécessaires à la sauvegarde de votre progression, à la publicité et à la stabilité de l'application.`,
+        h1: "1. Informations collectées",
+        p1: "Aucune création de compte n'est requise et nous ne collectons pas directement votre nom, adresse ou numéro de téléphone. Le jeu utilise le stockage local et des services tiers :",
+        l1: [
+          "<strong>Progression locale :</strong> Votre progression, ères débloquées, améliorations, récompenses quotidiennes et paramètres sont enregistrés localement sur votre appareil (<code>localStorage</code>).",
+          "<strong>Identifiants publicitaires :</strong> Google AdMob peut collecter votre identifiant publicitaire Android, adresse IP, pays/région, modèle d'appareil et interactions publicitaires.",
+          "<strong>Achats intégrés :</strong> Les achats facultatifs (comme « Remove Ads ») sont traités par Google Play Billing. Nous n'avons jamais accès à vos informations bancaires."
+        ],
+        h2: "2. Services tiers",
+        p2: "Le jeu intègre les services tiers suivants :",
+        h3: "3. Confidentialité des enfants",
+        p3: "Eras of Defense s'adresse à un public général et n'est pas destiné aux enfants de moins de 13 ans. Nous ne collectons pas sciemment de données personnelles d'enfants.",
+        h4: "4. Vos choix et suppression des données",
+        l4: [
+          "<strong>Supprimer les données locales :</strong> Effacez les données de l'application dans les paramètres Android ou désinstallez le jeu.",
+          "<strong>Publicité personnalisée :</strong> Désactivez les annonces personnalisées dans <em>Paramètres &gt; Google &gt; Annonces</em>."
+        ],
+        h5: "5. Contact",
+        p5: `Des questions ? Contactez <strong>${STUDIO_NAME}</strong> par e-mail à <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      es: {
+        title: "Política de Privacidad – Eras of Defense",
+        meta: `Fecha de entrada en vigor: 26 de diciembre de 2026 • Desarrollador: ${STUDIO_NAME} • Paquete: sk.eryobrany.game`,
+        intro: `Esta Política de Privacidad explica cómo <strong>${STUDIO_NAME}</strong> gestiona la información en el juego móvil <strong>Eras of Defense</strong> en Android. Solo recopilamos los datos técnicos mínimos necesarios para guardar tu progreso, mostrar anuncios y mantener la estabilidad de la aplicación.`,
+        h1: "1. Información que recopilamos",
+        p1: "No requerimos registro de cuenta ni recopilamos directamente tu nombre, dirección o teléfono. El juego utiliza almacenamiento local y servicios de terceros:",
+        l1: [
+          "<strong>Progreso local del juego:</strong> El progreso de la campaña, eras desbloqueadas, mejoras, recompensas diarias y ajustes se guardan localmente en tu dispositivo (<code>localStorage</code>).",
+          "<strong>Identificadores publicitarios:</strong> Google AdMob puede recopilar tu ID de publicidad de Android, dirección IP, ubicación aproximada (país), modelo de dispositivo e interacciones con anuncios.",
+          "<strong>Compras dentro de la aplicación:</strong> Las compras opcionales (como «Remove Ads») son procesadas de forma segura por Google Play Billing. Nunca recibimos tus datos bancarios."
+        ],
+        h2: "2. Servicios de terceros",
+        p2: "El juego integra los siguientes servicios de terceros:",
+        h3: "3. Privacidad de los menores",
+        p3: "Eras of Defense está dirigido a un público general y no a menores de 13 años. No recopilamos conscientemente datos personales de niños.",
+        h4: "4. Tus opciones y eliminación de datos",
+        l4: [
+          "<strong>Eliminar datos locales:</strong> Borra el almacenamiento de la aplicación en los ajustes de Android o desinstala el juego.",
+          "<strong>Personalización de anuncios:</strong> Puedes desactivar los anuncios personalizados en <em>Ajustes &gt; Google &gt; Anuncios</em>."
+        ],
+        h5: "5. Contacto",
+        p5: `¿Preguntas sobre privacidad? Contacta con <strong>${STUDIO_NAME}</strong> al correo <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      pt: {
+        title: "Política de Privacidade – Eras of Defense",
+        meta: `Data de vigência: 26 de dezembro de 2026 • Desenvolvedor: ${STUDIO_NAME} • Pacote: sk.eryobrany.game`,
+        intro: `Esta Política de Privacidade explica como <strong>${STUDIO_NAME}</strong> trata as informações no jogo móvel <strong>Eras of Defense</strong> no Android. Coletamos apenas os dados técnicos mínimos necessários para salvar o progresso, exibir anúncios e garantir a estabilidade do aplicativo.`,
+        h1: "1. Informações que coletamos",
+        p1: "Não exigimos criação de conta e não coletamos diretamente seu nome, endereço ou telefone. O jogo utiliza armazenamento local e serviços de terceiros:",
+        l1: [
+          "<strong>Progresso local do jogo:</strong> Progresso da campanha, eras desbloqueadas, melhorias, recompensas diárias e configurações ficam salvos localmente no dispositivo (<code>localStorage</code>).",
+          "<strong>Identificadores de publicidade:</strong> O Google AdMob pode coletar seu ID de publicidade do Android, endereço IP, localização aproximada (país), modelo do aparelho e interações com anúncios.",
+          "<strong>Compras no aplicativo:</strong> Compras opcionais (como "Remove Ads") são processadas pelo Google Play Billing. Não temos acesso aos dados do seu cartão."
+        ],
+        h2: "2. Serviços de terceiros",
+        p2: "O jogo utiliza os seguintes serviços de terceiros:",
+        h3: "3. Privacidade infantil",
+        p3: "Eras of Defense é destinado ao público em geral e não é direcionado a menores de 13 anos. Não coletamos intencionalmente dados pessoais de crianças.",
+        h4: "4. Suas escolhas e exclusão de dados",
+        l4: [
+          "<strong>Apagar dados locais:</strong> Limpe os dados do aplicativo nas configurações do Android ou desinstale o jogo.",
+          "<strong>Personalização de anúncios:</strong> Desative anúncios personalizados em <em>Configurações &gt; Google &gt; Anúncios</em>."
+        ],
+        h5: "5. Contato",
+        p5: `Dúvidas sobre privacidade? Entre em contato com <strong>${STUDIO_NAME}</strong> pelo e-mail <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      ru: {
+        title: "Политика конфиденциальности – Eras of Defense",
+        meta: `Дата вступления в силу: 26 декабря 2026 г. • Разработчик: ${STUDIO_NAME} • Пакет: sk.eryobrany.game`,
+        intro: `Настоящая Политика конфиденциальности описывает, как студия <strong>${STUDIO_NAME}</strong> обрабатывает данные в мобильной игре <strong>Eras of Defense</strong> на устройствах Android. Мы используем только минимальные технические данные, необходимые для сохранения прогресса, показа рекламы и стабильной работы приложения.`,
+        h1: "1. Какие данные мы собираем",
+        p1: "Игра не требует регистрации аккаунта и не собирает ваше имя, адрес или номер телефона. Используются локальное хранилище устройства и сторонние сервисы:",
+        l1: [
+          "<strong>Локальный прогресс игры:</strong> Прогресс кампании, открытые эпохи, улучшения, ежедневные награды и настройки сохраняются локально на вашем устройстве (<code>localStorage</code>).",
+          "<strong>Рекламные идентификаторы:</strong> Google AdMob может обрабатывать рекламный идентификатор Android, IP-адрес, примерное местоположение (страну), модель устройства и данные о взаимодействии с рекламой.",
+          "<strong>Внутриигровые покупки:</strong> Необязательные покупки (например, «Remove Ads») обрабатываются через Google Play Billing. Мы не получаем данные вашей банковской карты."
+        ],
+        h2: "2. Сторонние сервисы",
+        p2: "В игре используются следующие сторонние сервисы:",
+        h3: "3. Конфиденциальность детей",
+        p3: "Игра предназначена для широкой аудитории и не ориентирована на детей младше 13 лет. Мы сознательно не собираем персональные данные детей.",
+        h4: "4. Ваши права и удаление данных",
+        l4: [
+          "<strong>Удаление локальных данных:</strong> Очистите данные приложения в настройках Android или удалите игру, чтобы стереть весь локальный прогресс.",
+          "<strong>Настройка рекламы:</strong> Отключить персонализированную рекламу можно в разделе <em>Настройки &gt; Google &gt; Реклама</em>."
+        ],
+        h5: "5. Контакты",
+        p5: `По вопросам конфиденциальности обращайтесь в <strong>${STUDIO_NAME}</strong> по электронной почте <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`
+      },
+      zh: {
+        title: "隐私政策 – Eras of Defense",
+        meta: `生效日期：2026年12月26日 • 开发者：${STUDIO_NAME} • 应用包名：sk.eryobrany.game`,
+        intro: `本隐私政策说明 <strong>${STUDIO_NAME}</strong> 在 Android 手机游戏 <strong>Eras of Defense</strong> 中如何处理信息。我们仅收集保存游戏进度、展示广告以及维持应用稳定性所需的最低限度技术数据。`,
+        h1: "1. 我们收集的信息",
+        p1: "本游戏无需注册账号，也不会直接收集您的姓名、地址或电话号码。游戏使用设备本地存储和第三方服务：",
+        l1: [
+          "<strong>本地游戏进度：</strong>战役进度、已解锁时代、防御塔升级、每日奖励和设置均保存在您的设备本地（<code>localStorage</code>）。",
+          "<strong>广告与设备标识符：</strong>Google AdMob 可能会收集您的 Android 广告 ID、IP 地址、大致位置（国家/地区）、设备型号及广告互动数据。",
+          "<strong>应用内购买：</strong>可选购买项目（如“移除广告”）由 Google Play Billing 安全处理，我们不会获取您的银行卡信息。"
+        ],
+        h2: "2. 第三方服务",
+        p2: "本游戏集成了以下第三方服务：",
+        h3: "3. 儿童隐私",
+        p3: "本游戏面向普通大众，并非针对 13 岁以下儿童设计。我们不会故意收集儿童的个人信息。",
+        h4: "4. 您的选择与数据删除",
+        l4: [
+          "<strong>清除本地数据：</strong>您可随时在 Android 系统设置中清除应用存储数据或卸载游戏以删除所有本地进度。",
+          "<strong>广告个性化设置：</strong>您可在设备 <em>设置 &gt; Google &gt; 广告</em> 中停用个性化广告。"
+        ],
+        h5: "5. 联系我们",
+        p5: `如有隐私相关问题，请发送邮件至 <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a> 联系 <strong>${STUDIO_NAME}</strong>。`
+      },
+      ja: {
+        title: "プライバシーポリシー – Eras of Defense",
+        meta: `発効日：2026年12月26日 • 開発元：${STUDIO_NAME} • パッケージ：sk.eryobrany.game`,
+        intro: `本プライバシーポリシーは、<strong>${STUDIO_NAME}</strong> が提供するAndroid向けモバイルゲーム <strong>Eras of Defense</strong> における情報の取り扱いを説明するものです。進行状況の保存、広告の表示、およびアプリの安定性維持に必要な最小限の技術データのみを使用します。`,
+        h1: "1. 収集する情報",
+        p1: "アカウント登録は不要であり、氏名・住所・電話番号を直接収集することはありません。本ゲームは端末のローカルストレージおよび第三者サービスを利用します：",
+        l1: [
+          "<strong>ローカルのゲーム進行状況：</strong>キャンペーンの進行度、解放した時代、アップグレード、デイリー報酬、設定は端末内に保存されます（<code>localStorage</code>）。",
+          "<strong>広告および端末識別子：</strong>Google AdMobはAndroid広告ID、IPアドレス、おおよその位置情報（国・地域）、端末モデル、広告への操作データを収集する場合があります。",
+          "<strong>アプリ内課金：</strong>「広告削除」などのオプション購入はGoogle Play Billingによって安全に処理され、当方が決済情報を保持することはありません。"
+        ],
+        h2: "2. 第三者サービス",
+        p2: "本ゲームは以下の第三者サービスを利用しています：",
+        h3: "3. お子様のプライバシー",
+        p3: "本ゲームは一般向けであり、13歳未満のお子様を対象としたものではありません。お子様の個人情報を意図的に収集することはありません。",
+        h4: "4. データの削除と設定",
+        l4: [
+          "<strong>ローカルデータの削除：</strong>Androidの設定からアプリのストレージを消去するか、ゲームをアンインストールすることで保存データを削除できます。",
+          "<strong>広告のパーソナライズ：</strong>端末の <em>設定 &gt; Google &gt; 広告</em> からパーソナライズ広告をオフにできます。"
+        ],
+        h5: "5. お問い合わせ",
+        p5: `プライバシーに関するご質問は <strong>${STUDIO_NAME}</strong>（<a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>）までご連絡ください。`
+      },
+      ko: {
+        title: "개인정보 처리방침 – Eras of Defense",
+        meta: `시행일: 2026년 12월 26일 • 개발사: ${STUDIO_NAME} • 패키지: sk.eryobrany.game`,
+        intro: `본 개인정보 처리방침은 <strong>${STUDIO_NAME}</strong>가 Android 모바일 게임 <strong>Eras of Defense</strong>에서 정보를 처리하는 방법을 설명합니다. 당사는 게임 진행 상황 저장, 광고 표시 및 앱 안정성 유지에 필요한 최소한의 기술 데이터만 사용합니다.`,
+        h1: "1. 수집하는 정보",
+        p1: "계정 등록이 필요하지 않으며 이름, 주소, 전화번호를 직접 수집하지 않습니다. 게임은 기기 로컬 저장소 및 제3자 서비스를 사용합니다:",
+        l1: [
+          "<strong>로컬 게임 진행 상황:</strong> 캠페인 진행도, 잠금 해제된 시대, 업그레이드, 일일 보상 및 설정은 기기 로컬(<code>localStorage</code>)에 저장됩니다.",
+          "<strong>광고 및 기기 식별자:</strong> Google AdMob은 Android 광고 ID, IP 주소, 대략적인 위치(국가/지역), 기기 모델 및 광고 상호작용 데이터를 수집할 수 있습니다.",
+          "<strong>인앱 결제:</strong> '광고 제거' 등 선택적 구매는 Google Play Billing을 통해 안전하게 처리되며 당사는 결제 카드 정보를 저장하지 않습니다."
+        ],
+        h2: "2. 제3자 서비스",
+        p2: "본 게임은 다음 제3자 서비스를 통합하고 있습니다:",
+        h3: "3. 아동의 개인정보 보호",
+        p3: "본 게임은 일반 이용자를 대상으로 하며 만 13세 미만 아동을 대상으로 하지 않습니다. 당사는 아동의 개인정보를 고의로 수집하지 않습니다.",
+        h4: "4. 이용자 선택 및 데이터 삭제",
+        l4: [
+          "<strong>로컬 데이터 삭제:</strong> Android 설정에서 앱 저장공간을 지우거나 게임을 삭제하면 저장된 모든 진행 데이터가 삭제됩니다.",
+          "<strong>맞춤형 광고 설정:</strong> 기기의 <em>설정 &gt; Google &gt; 광고</em>에서 맞춤형 광고를 선택 해제할 수 있습니다."
+        ],
+        h5: "5. 문의처",
+        p5: `개인정보 관련 문의는 <strong>${STUDIO_NAME}</strong> 이메일(<a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>)로 연락해 주시기 바랍니다.`
+      }
+    };
+
+    function setLang(lang) {
+      const data = POLICIES[lang] || POLICIES.en;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      document.getElementById('policy-body').innerHTML = `
+        <h1>${data.title}</h1>
+        <p class="meta">${data.meta}</p>
+        <p>${data.intro}</p>
+        <h2>${data.h1}</h2>
+        <p>${data.p1}</p>
+        <ul>${data.l1.map(item => `<li>${item}</li>`).join('')}</ul>
+        <h2>${data.h2}</h2>
+        <p>${data.p2}</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services &amp; Google Play Billing</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob</a></li>
+        </ul>
+        <h2>${data.h3}</h2>
+        <p>${data.p3}</p>
+        <h2>${data.h4}</h2>
+        <ul>${data.l4.map(item => `<li>${item}</li>`).join('')}</ul>
+        <h2>${data.h5}</h2>
+        <p>${data.p5}</p>
+      `;
+    }
+
+    const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    setLang(POLICIES[browserLang] ? browserLang : 'en');
+  </script>
+</body>
+</html>
